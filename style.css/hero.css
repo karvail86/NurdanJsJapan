@@ -1,0 +1,93 @@
+
+
+.hero {
+  position: relative;
+  .info-hero {
+    margin-top: 200px;
+    margin-left: 100px;
+    color: white;
+    h1 {
+      font-size: 50px;
+      margin-bottom: 55px;
+      letter-spacing: 2px;
+    }
+    button {
+      border-radius: 3px;
+      color: rgb(14, 19, 24);
+      font-size: 10px;
+      padding: 13px 40px;
+      background: rgba(5, 157, 252, 0.97);
+    }
+  }
+  .movie {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 55px;
+    button {
+      color: white;
+      font-size: 20px;
+      background: rgba(128, 128, 128, 0);
+      padding: 15px 22px 15px 22px;
+      border: 2px solid rgb(255, 255, 255);
+      border-radius: 50%;
+    }
+  }
+  .app {
+    color: aliceblue;
+    display: flex;
+    gap: 60px;
+    font-size: 10px;
+    margin-top: 150px;
+    color: #9c9c9c;
+  }
+  .men-info {
+    position: absolute;
+    bottom: -18px;
+    color: white;
+    display: flex;
+    gap: 80px;
+    margin-left: 700px;
+    line-height: 25px;
+    h3 {
+      font-size: 30px;
+      letter-spacing: 3px;
+    }
+    span {
+      letter-spacing: 0;
+      font-size: 14px;
+      color: white;
+    }
+  }
+  .stick {
+    position: absolute;
+    top: 200px;
+    right: -50px;
+    padding: 20px;
+    color: white;
+    height: 150px;
+    width: 350px;
+    background: rgba(122, 122, 122, 0.377);
+    h4 {
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 30px;
+    }
+  }
+  .sliders {
+    position: absolute;
+    top: 120px;
+    line-height: 300px;
+    left: 112%;
+    border-left: 2px solid white;
+    height: 235px;
+    color: white;
+    .sliders-numb {
+        position: absolute;
+        top: -185px;
+        left: -10px;
+    }
+  }
+}

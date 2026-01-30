@@ -1,0 +1,24 @@
+.header {
+  display: flex;
+  gap: 530px;
+  align-items: center;
+  padding: 20px 10px;
+}
+.head {
+    h2 {
+        color: white;
+        font-size: 15px;
+    }
+}
+nav {
+  display: flex;
+  gap: 70px;
+  list-style: none;
+  margin-left: 300px;
+}
+li {
+  a {
+    color: white;
+    font-size: 15px;
+  }
+}
